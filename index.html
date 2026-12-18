@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            background: #444;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        iframe {
+            width: 100%;
+            height: calc(100vh - 65px);
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Mon CV</h2>
+        <a href="cv.pdf" download>Télécharger mon CV</a>
+    </header>
+
+    <iframe src="cv.pdf">
+        Votre navigateur ne prend pas en charge
+        l'affichage des PDF.
+        <a href="cv.pdf">Télécharger mon CV</a>
+    </iframe>
+
+</body>
+</html>
